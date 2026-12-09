@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de La Carihuela</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a4561">
+<meta name="description" content="Guía de la zona para huéspedes: transporte, supermercados, parkings y dónde comer en La Carihuela, Torremolinos.">
+<meta property="og:title" content="Guía de La Carihuela · Torremolinos">
+<meta property="og:image" content="https://northroadsmedia.com/carihuela/img/cover.jpg">
+<link rel="canonical" href="https://northroadsmedia.com/carihuela/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230a4561%22/%3E%3Ccircle cx=%2216%22 cy=%2214%22 r=%225%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%223%22/%3E%3Cpath d=%22M16 28c-5-6-8-10-8-14a8 8 0 0 1 16 0c0 4-3 8-8 14z%22 fill=%22none%22 stroke=%22%23c2502c%22 stroke-width=%222.5%22/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Outfit;font-weight:400;font-display:swap;src:url(fonts/outfit-400.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:600;font-display:swap;src:url(fonts/outfit-600.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:700;font-display:swap;src:url(fonts/outfit-700.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:800;font-display:swap;src:url(fonts/outfit-800.woff2) format("woff2")}
+/* VOICE: host's friendly welcome note, practical first, warm second.
+   IDEA: a whitewashed Andalusian wall with a blue tile sign: each place is a tile you tap to go.
+   PICTURE: the apartment photo as a full-bleed hero, real photos on every card.
+   COLOUR and TYPE: whitewash ground, Mediterranean blue fields, terracotta (the terrace floor) for actions. Outfit.
+   LAYOUT: hero, sticky section chips, one column of cards on phones, two on wide screens. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1a22);--card:light-dark(#ffffff,#10262f);--ink:light-dark(#0f2a36,#e8f1f4);--mute:light-dark(#557280,#9db6c1);
+--sea:light-dark(#0b6a96,#5cb8e0);--deep:#0a4561;--terra:#c2502c;--terra-ink:#ffffff;--line:light-dark(#dbe7ec,#21414e);--tint:light-dark(#eef6f9,#0f2f3c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+html.en [lang=es],html:not(.en) [lang=en]{display:none}
+.ic{width:1.1em;height:1.1em;flex:none;stroke-width:2}
+.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;color:#fff;background:#0a4561}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,69,97,.15) 30%,rgba(8,40,56,.92))}
+.hero .in{position:relative;z-index:1;padding:28px max(5vw,18px) 34px;max-width:1240px;width:100%;margin:0 auto}
+.hero h1{font-size:clamp(36px,9vw,56px);line-height:1.02;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.hero p{margin:0;font-size:17px;max-width:34em;opacity:.95}
+.place{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:6px 12px;border-radius:99px;font-weight:600;font-size:14px;margin-bottom:14px}
+.lang{position:absolute;top:14px;right:14px;z-index:2;display:flex;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);border-radius:99px;padding:4px}
+.lang button{font:600 15px Outfit,sans-serif;color:#fff;background:none;border:0;border-radius:99px;min-width:48px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--deep)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,14px);scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 15px;border-radius:99px;background:rgba(255,255,255,.12)}
+nav a:focus-visible,.btn:focus-visible,summary:focus-visible,.lang button:focus-visible{outline:3px solid #ffb59c;outline-offset:2px}
+.grp{max-width:1240px;margin:0 auto;padding:34px max(5vw,16px) 8px}
+.grp h2{font-size:clamp(26px,5vw,34px);line-height:1.1;margin:0 0 18px;color:var(--sea);font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(10,69,97,.06),0 10px 28px -16px rgba(10,69,97,.35)}
+.ph{aspect-ratio:16/10;background:var(--tint);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.kick{display:flex;gap:8px;align-items:center;margin:0;color:var(--terra);font-weight:600;font-size:14px}
+.card h3{margin:-4px 0 0;font-size:24px;line-height:1.15;font-weight:700}
+.desc{margin:0;color:var(--mute)}
+.meta{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.meta li{display:inline-flex;gap:6px;align-items:center;background:var(--tint);color:var(--ink);border-radius:10px;padding:6px 10px;font-size:14px;font-weight:600;white-space:nowrap}
+.meta .ic{color:var(--sea)}
+.btn{display:flex;gap:10px;align-items:center;justify-content:center;min-height:52px;padding:12px 18px;border-radius:14px;background:var(--terra);color:var(--terra-ink);text-decoration:none;font-weight:700;font-size:17px;margin-top:auto}
+.btn:active{transform:scale(.98)}
+.btn.sm{min-height:44px;font-size:15px;padding:8px 14px;margin:0;flex:none}
+.btn.ghost{background:#fff;color:var(--deep);margin:0}
+.rows{list-style:none;margin:0;padding:0;display:grid;gap:8px;margin-top:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:14px;background:var(--tint)}
+.row strong{display:block;line-height:1.25}
+.row .d{display:inline-flex;gap:5px;align-items:center;font-size:13px;color:var(--mute)}
+.route summary{display:flex;gap:8px;align-items:center;cursor:pointer;color:var(--sea);font-weight:600;min-height:44px;list-style:none}
+.route summary::-webkit-details-marker{display:none}
+.route img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.line{background:var(--tint);border-radius:14px;padding:12px 0 8px}
+.line-t{margin:0 14px 6px;font-weight:700;font-size:14px}
+.stops{list-style:none;margin:0;padding:8px 14px 4px;display:flex;overflow-x:auto;scroll-snap-type:x proximity}
+.stops li{flex:none;width:74px;position:relative;scroll-snap-align:center;text-align:center}
+.stops li::before{content:"";position:absolute;top:7px;left:0;right:0;height:4px;background:var(--sea)}
+.stops li:first-child::before{left:50%}.stops li:last-child::before{right:50%}
+.stops i{position:relative;display:block;width:18px;height:18px;margin:0 auto 6px;border-radius:50%;background:var(--card);border:4px solid var(--sea)}
+.stops b{display:block;font-size:11.5px;line-height:1.2;font-weight:600;color:var(--mute);padding:0 2px}
+.stops .key b{color:var(--ink)}
+.stops .here i{background:var(--terra);border-color:var(--terra);transform:scale(1.3)}
+.stops .here b{color:var(--terra);font-weight:800}
+.hint{margin:2px 14px 0;font-size:13px;color:var(--mute)}
+footer{margin-top:40px;background:var(--deep);color:#fff;padding:36px max(5vw,18px) 44px}
+footer .in{max-width:1240px;margin:0 auto;display:grid;gap:14px}
+footer h2{margin:0;font-size:26px;line-height:1.15}
+footer p{margin:0;opacity:.85}
+</style></head><body>
+<header class="hero">
+<img src="img/cover.jpg" alt="Salón del apartamento">
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+<div class="in">
+<span class="place"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg>La Carihuela · Torremolinos</span>
+<h1><span lang="es">Guía de la zona</span><span lang="en">Area guide</span></h1>
+<p><span lang="es">Transporte, súper, parkings y nuestros sitios favoritos para comer y pasear. Pulsa «Cómo llegar» y Google Maps te guía desde donde estés.</span><span lang="en">Transport, groceries, parking and our favourite places to eat and walk. Tap “Directions” and Google Maps guides you from wherever you are.</span></p>
+</div></header>
+<nav aria-label="Secciones"><a href="#moverse"><span lang="es">Moverse</span><span lang="en">Getting around</span></a><a href="#servicios"><span lang="es">Compras y servicios</span><span lang="en">Shopping &amp; services</span></a><a href="#comer"><span lang="es">Comer y beber</span><span lang="en">Eat &amp; drink</span></a><a href="#pasear"><span lang="es">Pasear</span><span lang="en">Walks</span></a></nav>
+<main><section class="grp" id="moverse"><h2><span lang="es">Moverse</span><span lang="en">Getting around</span></h2><div class="cards"><article class="card" id="tren">
+<div class="ph"><img loading="lazy" src="img/tren_estacion.jpg" alt="Estación Montemar Alto"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
+  <path d="m9 15-1-1" />
+  <path d="m15 15 1-1" />
+  <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
+  <path d="m8 19-2 3" />
+  <path d="m16 19 2 3" />
+</svg><span lang="es">Tren de Cercanías</span><span lang="en">Commuter train</span></p>
+<h3><span lang="es">Estación Montemar Alto</span><span lang="en">Estación Montemar Alto</span></h3>
+<p class="desc"><span lang="es">La línea C-1 une Málaga Centro con toda la costa hasta Fuengirola y para en el aeropuerto. Atajo: sube en el ascensor del Parque de la Batería (1 €), cruza el parque y llegas a la estación.</span><span lang="en">Line C-1 links Málaga Centro with the whole coast up to Fuengirola, with a stop at the airport. Shortcut: take the Parque de la Batería lift (€1), walk through the park and you&#x27;re at the station.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>850 m · 11 min</span></li></ul>
+<div class="line"><p class="line-t">C-1 · <span lang="es">Fuengirola ↔ Málaga Centro</span><span lang="en">Fuengirola ↔ Málaga Centro</span></p><ol class="stops"><li class="key"><i></i><b>Fuengirola</b></li><li class=""><i></i><b>Los Boliches</b></li><li class=""><i></i><b>Torreblanca</b></li><li class=""><i></i><b>Carvajal</b></li><li class=""><i></i><b>Torremuelle</b></li><li class=""><i></i><b>Benalmádena-Arroyo de la Miel</b></li><li class=""><i></i><b>El Pinillo</b></li><li class="here"><i></i><b>Montemar Alto</b></li><li class=""><i></i><b>Torremolinos</b></li><li class=""><i></i><b>La Colina</b></li><li class=""><i></i><b>Los Álamos</b></li><li class=""><i></i><b>Plaza Mayor</b></li><li class="key"><i></i><b>Aeropuerto</b></li><li class=""><i></i><b>Guadalhorce</b></li><li class=""><i></i><b>Victoria Kent</b></li><li class="key"><i></i><b>Málaga María Zambrano</b></li><li class="key"><i></i><b>Málaga Centro Alameda</b></li></ol><p class="hint"><span lang="es">Desliza para ver todas las paradas</span><span lang="en">Swipe to see all stops</span></p></div>
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Estaci%C3%B3n+de+Montemar+Alto%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/tren_mapa.jpg" alt="Mapa de la ruta a Estación Montemar Alto"></details>
+</div></article><article class="card" id="bus">
+<div class="ph"><img loading="lazy" src="img/bus_mapa.jpg" alt="Línea M-110 · Parada Montemar"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 6v6" />
+  <path d="M15 6v6" />
+  <path d="M2 12h19.6" />
+  <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" />
+  <circle cx="7" cy="18" r="2" />
+  <path d="M9 18h5" />
+  <circle cx="16" cy="18" r="2" />
+</svg><span lang="es">Autobús</span><span lang="en">Bus</span></p>
+<h3><span lang="es">Línea M-110 · Parada Montemar</span><span lang="en">Línea M-110 · Parada Montemar</span></h3>
+<p class="desc"><span lang="es">La parada está a 100 m del apartamento. La M-110 (Málaga – Torremolinos – Benalmádena Costa) te lleva a la estación María Zambrano y al centro de Málaga. En la misma parada paran también la M-112, M-120 y M-121.</span><span lang="en">The stop is 100 m from the apartment. The M-110 (Málaga – Torremolinos – Benalmádena Costa) takes you to María Zambrano train station and Málaga city centre. The M-112, M-120 and M-121 also stop here.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>100 m</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parada+de+autob%C3%BAs+Montemar%2C+Avenida+Carlota+Alessandri%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+
+</div></article></div></section><section class="grp" id="servicios"><h2><span lang="es">Compras y servicios</span><span lang="en">Shopping &amp; services</span></h2><div class="cards"><article class="card" id="super">
+<div class="ph"><img loading="lazy" src="img/super_mapa.jpg" alt="Supermercados cercanos"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="8" cy="21" r="1" />
+  <circle cx="19" cy="21" r="1" />
+  <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+</svg><span lang="es">Supermercados</span><span lang="en">Supermarkets</span></p>
+<h3><span lang="es">Supermercados cercanos</span><span lang="en">Nearby supermarkets</span></h3>
+<p class="desc"><span lang="es">Tres opciones a pocos minutos: Carrefour Express y Supermercado Bulto, junto a la playa, y ALDI en la avenida Carlota Alessandri.</span><span lang="en">Three options a few minutes away: Carrefour Express and Supermercado Bulto near the beach, and ALDI on Avenida Carlota Alessandri.</span></p>
+
+
+<ul class="rows"><li class="row"><div><strong>Carrefour Express</strong></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Carrefour+Express%2C+La+Carihuela%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li><li class="row"><div><strong>Supermercado Bulto</strong></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Supermercado+Bulto%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li><li class="row"><div><strong>ALDI</strong></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=ALDI%2C+Avenida+Carlota+Alessandri%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li></ul>
+
+</div></article><article class="card" id="parking">
+<div class="ph"><img loading="lazy" src="img/parking_aladino.jpg" alt="Parkings cercanos"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M9 17V7h4a3 3 0 0 1 0 6H9" />
+</svg><span lang="es">Parkings públicos</span><span lang="en">Public car parks</span></p>
+<h3><span lang="es">Parkings cercanos</span><span lang="en">Nearby car parks</span></h3>
+<p class="desc"><span lang="es">Dos aparcamientos públicos a pocos minutos andando del apartamento.</span><span lang="en">Two public car parks a short walk from the apartment.</span></p>
+
+
+<ul class="rows"><li class="row"><div><strong>Aparcamiento Aladino</strong><span class="d"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg>240 m · 4 min</span></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Aparcamiento+Aladino%2C+Torremolinos&amp;travelmode=driving" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li><li class="row"><div><strong>Parking Indigo Torremolinos Carihuela</strong><span class="d"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg>500 m · 7 min</span></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parking+Indigo+Torremolinos+Carihuela&amp;travelmode=driving" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li></ul>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/parking_aladino_mapa.jpg" alt="Mapa de la ruta a Parkings cercanos"></details>
+</div></article><article class="card" id="lavanderia">
+<div class="ph"><img loading="lazy" src="img/lavanderia.jpg" alt="Lavandería Alessandri"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 6h3" />
+  <path d="M17 6h.01" />
+  <rect width="18" height="20" x="3" y="2" rx="2" />
+  <circle cx="12" cy="13" r="5" />
+  <path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5" />
+</svg><span lang="es">Lavandería autoservicio</span><span lang="en">Self-service laundry</span></p>
+<h3><span lang="es">Lavandería Alessandri</span><span lang="en">Lavandería Alessandri</span></h3>
+<p class="desc"><span lang="es">Lavadoras y secadoras de autoservicio, con horario amplio.</span><span lang="en">Self-service washers and dryers, with long opening hours.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>350 m · 5 min</span></li><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>Av. Carlota Alessandri, 89</span></li><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <polyline points="12 6 12 12 16 14" />
+</svg><span>8:00 – 23:00</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Lavander%C3%ADa+Alessandri%2C+Avenida+Carlota+Alessandri+89%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+
+</div></article></div></section><section class="grp" id="comer"><h2><span lang="es">Comer y beber</span><span lang="en">Eat &amp; drink</span></h2><div class="cards"><article class="card" id="menu">
+<div class="ph"><img loading="lazy" src="img/rj.jpg" alt="Cafetería Restaurante RJ"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z" />
+  <path d="M7 21h10" />
+  <path d="M19.5 12 22 6" />
+  <path d="M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62" />
+  <path d="M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62" />
+  <path d="M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62" />
+</svg><span lang="es">Menú del día</span><span lang="en">Menu of the day</span></p>
+<h3><span lang="es">Cafetería Restaurante RJ</span><span lang="en">Cafetería Restaurante RJ</span></h3>
+<p class="desc"><span lang="es">Comida casera, económica y variada. Perfecto para comer a mediodía sin complicarse.</span><span lang="en">Homemade food, affordable and varied. Ideal for an easy lunch.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>Centro Comercial Montemar</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cafeter%C3%ADa+Restaurante+RJ%2C+Centro+Comercial+Montemar%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/rj_mapa.jpg" alt="Mapa de la ruta a Cafetería Restaurante RJ"></details>
+</div></article><article class="card" id="espetos">
+<div class="ph"><img loading="lazy" src="img/tela.jpg" alt="Espetos a pie de playa"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" />
+  <path d="M18 12v.5" />
+  <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86" />
+  <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" />
+  <path d="M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" />
+  <path d="m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" />
+</svg><span lang="es">Pescado típico malagueño</span><span lang="en">Authentic Málaga fish &amp; seafood</span></p>
+<h3><span lang="es">Espetos a pie de playa</span><span lang="en">Espetos on the beach</span></h3>
+<p class="desc"><span lang="es">Sardinas asadas en caña sobre las brasas: el plato más típico de la costa. Dos sitios en el paseo de La Carihuela.</span><span lang="en">Sardines grilled on skewers over embers, the coast&#x27;s signature dish. Two spots on La Carihuela promenade.</span></p>
+
+
+<ul class="rows"><li class="row"><div><strong>La Caleta Beach Club</strong></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=La+Caleta+Beach+Club%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li><li class="row"><div><strong>Tela Marinera Chiringuito</strong><span class="d"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg>700 m · 10 min</span></div><a class="btn sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tela+Marinera+Chiringuito%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a></li></ul>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/espetos_mapa.jpg" alt="Mapa de la ruta a Espetos a pie de playa"></details>
+</div></article><article class="card" id="tahona">
+<div class="ph"><img loading="lazy" src="img/tahona_mapa.jpg" alt="La Tahona de la Carihuela"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 2v2" />
+  <path d="M14 2v2" />
+  <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
+  <path d="M6 2v2" />
+</svg><span lang="es">Desayunos y raciones</span><span lang="en">Breakfast &amp; dishes to share</span></p>
+<h3><span lang="es">La Tahona de la Carihuela</span><span lang="en">La Tahona de la Carihuela</span></h3>
+<p class="desc"><span lang="es">Desayunos y raciones variadas con terraza en plena calle Bulto.</span><span lang="en">Breakfasts and a variety of dishes to share, with a terrace on Calle Bulto.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>5 min</span></li><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>C/ Bulto, 34</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=La+Tahona+de+la+Carihuela%2C+Calle+Bulto+34%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+
+</div></article><article class="card" id="rias">
+<div class="ph"><img loading="lazy" src="img/rias.jpg" alt="Restaurante Las Rías"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+  <path d="M7 2v20" />
+  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+</svg><span lang="es">Medias raciones</span><span lang="en">Half portions</span></p>
+<h3><span lang="es">Restaurante Las Rías</span><span lang="en">Restaurante Las Rías</span></h3>
+<p class="desc"><span lang="es">Si no tienes mucha hambre: medias raciones a un precio muy asequible. También desayunos y tapas.</span><span lang="en">If you&#x27;re not very hungry: half portions at a very affordable price. Breakfast and tapas too.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>290 m · 5 min</span></li><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>C/ Bulto, 41</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante+Las+R%C3%ADas%2C+Calle+Bulto+41%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+
+</div></article><article class="card" id="vina">
+<div class="ph"><img loading="lazy" src="img/vina.jpg" alt="La Viña de Ale"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z" />
+  <path d="M6 17h12" />
+</svg><span lang="es">Cena especial</span><span lang="en">Special dinner</span></p>
+<h3><span lang="es">La Viña de Ale</span><span lang="en">La Viña de Ale</span></h3>
+<p class="desc"><span lang="es">Para una cena «gourmet» un poco más especial: tapas creativas y buena selección de vinos.</span><span lang="en">For a somewhat more special “gourmet” dinner: creative tapas and a good wine list.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>800 m · 11 min</span></li><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>C/ Salvador Allende, 42</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=La+Vi%C3%B1a+de+Ale%2C+Calle+Salvador+Allende+42%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+
+</div></article><article class="card" id="barracuda">
+<div class="ph"><img loading="lazy" src="img/barracuda.jpg" alt="Azotea Hotel La Barracuda"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 22h8" />
+  <path d="M7 10h10" />
+  <path d="M12 15v7" />
+  <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z" />
+</svg><span lang="es">Una copa tranquila</span><span lang="en">Drinks &amp; chill</span></p>
+<h3><span lang="es">Azotea Hotel La Barracuda</span><span lang="en">Azotea Hotel La Barracuda</span></h3>
+<p class="desc"><span lang="es">Terraza en la azotea con vistas al mar, para tomar algo con calma.</span><span lang="en">Rooftop terrace with sea views, for a relaxed drink.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>950 m · 13 min</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hotel+La+Barracuda%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/barracuda_mapa.jpg" alt="Mapa de la ruta a Azotea Hotel La Barracuda"></details>
+</div></article></div></section><section class="grp" id="pasear"><h2><span lang="es">Pasear</span><span lang="en">Walks</span></h2><div class="cards"><article class="card" id="bulto">
+<div class="ph"><img loading="lazy" src="img/bulto.jpg" alt="Calle Bulto"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span lang="es">Bulevar peatonal</span><span lang="en">Pedestrian boulevard</span></p>
+<h3><span lang="es">Calle Bulto</span><span lang="en">Calle Bulto</span></h3>
+<p class="desc"><span lang="es">La calle peatonal de La Carihuela, llena de bares, restaurantes y tiendas, a un paso de la playa.</span><span lang="en">La Carihuela&#x27;s pedestrian street, full of bars, restaurants and shops, a step from the beach.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>5 min</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle+Bulto%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/bulto_mapa.jpg" alt="Mapa de la ruta a Calle Bulto"></details>
+</div></article><article class="card" id="bateria">
+<div class="ph"><img loading="lazy" src="img/bateria.jpg" alt="Parque de la Batería"></div>
+<div class="bd">
+<p class="kick"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z" />
+  <path d="M7 16v6" />
+  <path d="M13 19v3" />
+  <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" />
+</svg><span lang="es">Parque y mirador</span><span lang="en">Park &amp; viewpoint</span></p>
+<h3><span lang="es">Parque de la Batería</span><span lang="en">Parque de la Batería</span></h3>
+<p class="desc"><span lang="es">Lago, jardines y mirador sobre la costa. Su ascensor panorámico te deja junto a la estación de tren.</span><span lang="en">Lake, gardens and a viewpoint over the coast. Its panoramic lift drops you next to the train station.</span></p>
+<ul class="meta"><li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" />
+</svg><span>270 m · 4 min</span></li></ul>
+
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parque+de+la+Bater%C3%ADa%2C+Torremolinos&amp;travelmode=walking" target="_blank" rel="noopener"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg><span lang="es">Cómo llegar</span><span lang="en">Directions</span></a>
+<details class="route"><summary><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span lang="es">Ver la ruta desde el apartamento</span><span lang="en">See the route from the apartment</span></summary><img loading="lazy" src="img/bateria_mapa.jpg" alt="Mapa de la ruta a Parque de la Batería"></details>
+</div></article></div></section></main>
+<footer><div class="in">
+<h2><span lang="es">¡Disfruta de tu estancia!</span><span lang="en">Enjoy your stay!</span></h2>
+<p><span lang="es">Horarios y precios pueden cambiar: confírmalos en Google Maps antes de ir.</span><span lang="en">Opening hours and prices may change: check them on Google Maps before you go.</span></p>
+<a class="btn ghost" href="pdf/"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  
+  
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <polyline points="7 10 12 15 17 10" />
+  <line x1="12" x2="12" y1="15" y2="3" />
+</svg><span lang="es">Descargar la guía en PDF</span><span lang="en">Download the guide as PDF</span></a>
+</div></footer>
+<script>
+{
+const root=document.documentElement,btns=[...document.querySelectorAll('.lang button')];
+const set=l=>{root.classList.toggle('en',l==='en');root.lang=l;btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));try{localStorage.setItem('lang',l)}catch(_){}};
+let saved=null;try{saved=localStorage.getItem('lang')}catch(_){}
+set(saved||((navigator.language||'es').toLowerCase().startsWith('es')?'es':'en'));
+btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+}
+</script>
+</body></html>
